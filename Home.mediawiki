@@ -1,6 +1,8 @@
 == Welcome to the obgycommuidea wiki! ==
 === General Gynecology ===
 * 소음순유착 : 상병,처방 코드, 에스트로젠크림만드는 법  [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-01Labiofushion.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-01Labiofushion.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-01Labiofushion.pdf pdf]
+* 곤지름 : 상병,처방 코드, 알다라크림 [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-02condyloma.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-02condyloma.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-02condyloma.pdf pdf]
+* 바도린선 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-03bartholin.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-03bartholin.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-03bartholin.pdf pdf]
 === Obstetrics ===  
 === Endo & infertility ===
 === Oncology ===

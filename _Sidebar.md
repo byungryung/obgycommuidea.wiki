@@ -1,1 +1,0 @@
-* [[home#Gynecology|일반부인과]]

@@ -1,0 +1,7 @@
+== Welcome to the obgycommuidea wiki! ==
+=== General Gynecology ===
+* 소음순유착 : 상병,처방 코드, 에스트로젠크림만드는 법  [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-01Labiofushion.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-01Labiofushion.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-01Labiofushion.pdf pdf]
+=== Obstetrics ===  
+=== Endo & infertility ===
+=== Oncology ===
+=== Internal medicine ===

@@ -114,7 +114,9 @@
 * 부종 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/MED-05edema.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/MED-05edema.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/MED-05edema.pdf pdf] 
 * 간기능검사이상 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/MED-06AbnormalLFT.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/MED-06AbnormalLFT.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/MED-06AbnormalLFT.pdf pdf] 
 === LAW ===
-*  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-00_1insurance.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-00_1insurance.pdf pdf] 
+*  의료보험 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-00_1insurance.tex source] 
+**
+** 
 * 비급여 산부인과에서 조심할부분 I [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-00bi.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00bi.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-00bi.pdf pdf] 
 * 비급여 산부인과에서 조심할부분 I [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-00bi1.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00bi1.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-00bi1.pdf pdf] 
 * 초진과 재진의 구분 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-01firstvssecond.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-01firstvssecond.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-01firstvssecond.pdf pdf] 
@@ -129,7 +131,9 @@
 * 비급여원내 약품관_외용약 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-10cream.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-10cream.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-10cream.pdf pdf] 
 * 삭감 조심해야할 약물 - 항히스타민 제제들 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-11antihistamin.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-11antihistamin.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-11antihistamin.pdf pdf] 
 * 2016년 질식분만숫가 변화 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-122016OBchange.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-122016OBchange.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-122016OBchange.pdf pdf] 
-*  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-13DRG.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-13DRG.pdf pdf] 
+* DRG 포괄수가제 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-13DRG.tex source] 
+** 
+** 
 * 치료,재료 신고 방법 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-13materialsingo.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13materialsingo.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-13materialsingo.pdf pdf] 
 * 현지조사 
 ** 현지조사 대강 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-21silsa.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-21silsa.pdf pdf] 

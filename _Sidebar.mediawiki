@@ -2,7 +2,7 @@
 * [[home#Ultrasonography|초음파]]
 * [[home#Obstetrics|산과]]
 * [[home#Oncology|부인종양]]
-* [[home#Endo&Infertility|불임및 내분비]]
+* [[home#Endo_N_Infertility|불임및 내분비]]
 * [[home#UroGynecology|부인비뇨기]]
 * [[home#Internal_Medicine|내과]]
 * [[home#LAW|법률]]

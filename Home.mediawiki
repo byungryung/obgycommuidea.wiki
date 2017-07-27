@@ -147,7 +147,7 @@
 *  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-41Drfee.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-41Drfee.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-41Drfee.pdf pdf] 
 *  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-42onedaytwodes.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-42onedaytwodes.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-42onedaytwodes.pdf pdf] 
 *  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/LAW-43rejectDx.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-43rejectDx.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/LAW-43rejectDx.pdf pdf] 
-=== Prevention medicine ===
+=== Prevention ===
 *  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/Prevention.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/Prevention.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/Prevention.pdf pdf] 
 *  : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/Prevention2.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/Prevention2.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/Prevention2.pdf pdf] 
 === Laboratory ===

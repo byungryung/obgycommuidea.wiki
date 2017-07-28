@@ -1,5 +1,5 @@
-== Welcome to the obgycommuidea wiki! ==
-=== Ultrasonography ===
+# Welcome to the obgycommuidea wiki! 
+## Ultrasonography 
 * 초음파 급여화 원칙 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-01principle.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-01principle.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-01principle.pdf pdf] 
 * 임신주수별 급여 횟수 및 차트기재 내용 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-02charting.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-02charting.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-02charting.pdf pdf] 
 * 도플러 10% 가산 : 언제 가능 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-03Adddoppler.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-03Adddoppler.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-03Adddoppler.pdf pdf] 
@@ -14,7 +14,7 @@
 * 질병으로본 산과초음파 급여화 및 분만급여화 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-12Commonsituation.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-12Commonsituation.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-12Commonsituation.pdf pdf] 
 * 부인과 초음파의 급여 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-13GY.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-13GY.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-13GY.pdf pdf] 
 * 여성생식기 초음파 및 유도초음파 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-14GYtable.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-14GYtable.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-14GYtable.pdf pdf] 
-=== Obstetrics ===
+## Obstetrics 
 * 2017년 보험숫가변동, 외래본인부담금인하 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-002017change.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-002017change.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-002017change.pdf pdf] 
 * 2016년 보험숫가변동 : 초음파급여화, 질식분만및 제왕절개 숫가변동 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-002016change.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-002016change.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-002016change.pdf pdf] 
 * 고위험비교 질식분만vs제왕절개vs초음파 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-23vsHighrisk.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-23vsHighrisk.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-23vsHighrisk.pdf pdf] 
@@ -47,7 +47,7 @@
 * 처방의약품반납 가능여무 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-20twoanesthesia.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-20twoanesthesia.pdf pdf] 
 * 무통분만 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-21epidural.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-21epidural.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-21epidural.pdf pdf] 
 * 출산진료비지원 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/OB-22share.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-22share.pdf pdf] 
-=== General_Gynecology ===
+## General_Gynecology 
 * 소음순유착 : 상병,처방 코드, 에스트로젠크림만드는 법 [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-01Labiofushion.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-01Labiofushion.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-01Labiofushion.pdf pdf] 
 * 곤지름 : 상병,처방 코드, 알다라크림 [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-02condyloma.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-02condyloma.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-02condyloma.pdf pdf] 
 * 바도린선 : 상병,처방 코드 [https://github.com/byungryung/obgycommuidea/blob/master/source/GY-03bartholin.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/GY-03bartholin.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-03bartholin.pdf pdf] 

@@ -1,6 +1,6 @@
 # Welcome to the obgycommuidea wiki! 
 ## Ultrasonography 
-* [초음파 급여화 원칙 : 상병,처방 코드] (https://github.com/byungryung/obgycommuidea/blob/master/source/US-01principle.tex source) (https://github.com/byungryung/obgycommuidea/blob/master/image/US-01principle.png img) (https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-01principle.pdf pdf) 
+* [초음파 급여화 원칙 : 상병,처방 코드] (https://github.com/byungryung/obgycommuidea/blob/master/source/US-01principle.tex "source") (https://github.com/byungryung/obgycommuidea/blob/master/image/US-01principle.png "img") (https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-01principle.pdf "pdf") 
 * 임신주수별 급여 횟수 및 차트기재 내용 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-02charting.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-02charting.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-02charting.pdf pdf] 
 * 도플러 10% 가산 : 언제 가능 [https://github.com/byungryung/obgycommuidea/blob/master/source/US-03Adddoppler.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-03Adddoppler.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-03Adddoppler.pdf pdf] 
 * 임산부 일반초음파 QNA [https://github.com/byungryung/obgycommuidea/blob/master/source/US-04OBcharting.tex source] [https://github.com/byungryung/obgycommuidea/blob/master/image/US-04OBcharting.png img] [https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-04OBcharting.pdf pdf] 

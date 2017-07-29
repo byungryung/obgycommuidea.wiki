@@ -1,12 +1,12 @@
 # Welcome to the obgycommuidea wiki! 
 - [Ultrasonography](#ultrasonography)
 - [Obstetrics](#obstetrics)
-- [[General Gynecology](General_Gynecology)](#-general-gynecology--general-gynecology-)
+- [General Gynecology](#General_Gynecology)
 - [Oncology](#oncology)
 - [Endo_N_Infertility](#endo-n-infertility)
 - [UroGynecology](#urogynecology)
 - [Internal_Medicine](#internal-medicine)
-- [[LAW](#LAW)](#-law---law-)
+- [LAW](#law)
 - [Prevention](#prevention)
 - [Laboratory](#laboratory)
 

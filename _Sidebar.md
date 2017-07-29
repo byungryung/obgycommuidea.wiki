@@ -1,4 +1,4 @@
-* [일반부인과](./#General_Gynecology)
+* [일반부인과](#General_Gynecology)
 * [초음파] (#Ultrasonography)
 * [[home#Obstetrics|산과]]
 * [[home#Oncology|부인종양]]

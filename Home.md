@@ -1,7 +1,7 @@
 # Welcome to the obgycommuidea wiki! 
 1. [일반부인과](#General_Gynecology)
 2. [법률](#LAW)
-
+[테스트](#LAW)
 ## Ultrasonography 
 * 초음파 급여화 원칙 : 상병,처방 코드 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/US-01principle.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/US-01principle.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-01principle.pdf "pdf") 
 * 임신주수별 급여 횟수 및 차트기재 내용 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/US-02charting.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/US-02charting.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/US-02charting.pdf "pdf") 

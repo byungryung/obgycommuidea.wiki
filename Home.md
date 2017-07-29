@@ -1,7 +1,7 @@
 # Welcome to the obgycommuidea wiki! 
 - [Ultrasonography](#ultrasonography)
 - [Obstetrics](#obstetrics)
-- [General Gynecology](#General_Gynecology)
+- [Gynecology](#Gynecology)
 - [Oncology](#oncology)
 - [Endo_N_Infertility](#endo-n-infertility)
 - [UroGynecology](#urogynecology)
@@ -60,7 +60,7 @@
 * 처방의약품반납 가능여무 : 상병,처방 코드 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/OB-20twoanesthesia.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-20twoanesthesia.pdf "pdf") 
 * 무통분만 : 상병,처방 코드 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/OB-21epidural.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-21epidural.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-21epidural.pdf "pdf") 
 * 출산진료비지원 : 상병,처방 코드 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/OB-22share.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/OB-22share.pdf "pdf") 
-## [General Gynecology](General_Gynecology) 
+## Gynecology 
 * 소음순유착 : 상병,처방 코드, 에스트로젠크림만드는 법 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/GY-01Labiofushion.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-01Labiofushion.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-01Labiofushion.pdf "pdf") 
 * 곤지름 : 상병,처방 코드, 알다라크림 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/GY-02condyloma.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-02condyloma.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-02condyloma.pdf "pdf") 
 * 바도린선 : 상병,처방 코드 [source](https://github.com/byungryung/obgycommuidea/blob/master/source/GY-03bartholin.tex "source") [image](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-03bartholin.png "img") [pdf](https://github.com/byungryung/obgycommuidea/blob/master/sectionpdf/GY-03bartholin.pdf "pdf") 

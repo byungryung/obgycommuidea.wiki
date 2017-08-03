@@ -50,7 +50,29 @@
 [출산진료비지원 ](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img")
 
 ## [Gynecology](Gynecology)
-**소음순유착** : 상병,처방 코드, 에스트로젠크림만드는 법, **곤지름**: 상병,처방 코드, 알다라크림, **바도린선** : 상병,처방 코드, **외음부 농양** : 상병,처방 코드, **외음종양** : 상병,처방 코드, **자궁경관개대술** : 상병,처방 코드, 봉합사제거술 : 상병,처방 코드, **질이물제거술** : 상병,처방 코드, **외래주사만** : 상병,처방 코드, **방광염** : 상병,처방 코드, **혈뇨** : 상병,처방 코드, **질외음캔디다증** : 상병,처방 코드, **세균성질염** : 상병,처방 코드, 질염관련 **PCR**검사 : 상병,처방 코드, 질염관련 **균배양검사** : 상병,처방 코드, **헤르페스성 질염** : 상병,처방 코드, **임질** : 상병,처방 코드, **매독** : 상병,처방 코드, **질강처치** : 상병,처방 코드, **Vaginal laceration** : 상병,처방 코드, **Vulva hematoma** : 상병,처방 코드, **주사바늘에 찔렸을때** : 상병,처방 코드, **수술당일 청구된 수술후 처치료**
+[소음순유착](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-01Labiofushion.png "img") : 상병,처방 코드, 에스트로젠크림만드는 법,
+[곤지름](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-02condyloma.png "img") : 상병,처방 코드, 알다라크림,
+[바도린선](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-03bartholin.png "img") : 상병,처방 코드,
+[외음부 농양](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-04vulvaabscess.png "img") : 상병,처방 코드,
+[외음종양](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-05vulvamass.png "img") : 상병,처방 코드,
+[자궁경관개대술](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-06Cxdilatation.png "img") : 상병,처방 코드,
+[봉합사제거술](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-07SO.png "img") : 상병,처방 코드,
+[질이물제거술](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-08Foreignbody.png "img") : 상병,처방 코드,
+[외래주사만](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-09OnlyIV.png "img") : 상병,처방 코드,
+[방광염](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-10cystitis.png "img") : 상병,처방 코드,
+[혈뇨](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-11Hematuria.png "img") : 상병,처방 코드,
+[질외음캔디다증](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-12CVV.png "img") : 상병,처방 코드,
+[세균성질염](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-13BV.png "img") : 상병,처방 코드,
+질염관련 [PCR검사](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-14PCR.png "img") : 상병,처방 코드,
+질염관련 [균배양검사](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-15culture.png "img") : 상병,처방 코드,
+[헤르페스성 질염](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-16HERPES.png "img") : 상병,처방 코드,
+[임질](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-17Gonorrhea.png "img") : 상병,처방 코드,
+[매독](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-18syphilis.png "img") : 상병,처방 코드,
+[질강처치](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-19vaginaldouch.png "img") : 상병,처방 코드,
+[Vaginal laceration](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-20Vaginallaceration.png "img") : 상병,처방 코드,
+[Vulva hematoma : 상병,처방 코드 (https://github.com/byungryung/obgycommuidea/blob/master/image/GY-21Vulvahematoma.png "img") ,
+[주사바늘에 찔렸을때](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-22neddlepuncture.png "img") : 상병,처방 코드,
+[수술당일 청구된 수술후 처치료](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-23todaypostopcare.png "img")
 ## [Oncology](Oncology)
 [RCC](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-01RCC.png "img"), [ASCUS](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-02ASCUS.png "img") : 상병,처방 코드,[CIS](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-03CIS.png "img") : 상병,처방 코드, [자궁경부폴립](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-04CxPolyp.png "img") : 상병,처방 코드, [두가지이상의 수술](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-05Twoprocedure.png "img")시 수기료산정방법 : 상병,처방 코드, [난소암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-06OvarianCA.png "img") : 상병,처방 코드, [자궁내막암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-07EndometrialCA.png "img") : 상병,처방 코드, [자궁근종(전반)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-08Myoma(General).png "img") : 상병,처방 코드, [자궁근종(내과적치료)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-10Myoma(Medical).png "img") : 상병,처방 코드, [자궁근종(HIFU)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-11Myoma(HIFU).png "img"), [유방암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-12BreastCA.png "img") : 상병,처방 코드
 ## [불임및내분비](불임및내분비)

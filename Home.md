@@ -76,7 +76,22 @@
 ## [Oncology](Oncology)
 [RCC](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-01RCC.png "img"), [ASCUS](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-02ASCUS.png "img") : 상병,처방 코드,[CIS](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-03CIS.png "img") : 상병,처방 코드, [자궁경부폴립](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-04CxPolyp.png "img") : 상병,처방 코드, [두가지이상의 수술](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-05Twoprocedure.png "img")시 수기료산정방법 : 상병,처방 코드, [난소암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-06OvarianCA.png "img") : 상병,처방 코드, [자궁내막암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-07EndometrialCA.png "img") : 상병,처방 코드, [자궁근종(전반)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-08Myoma(General).png "img") : 상병,처방 코드, [자궁근종(내과적치료)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-10Myoma(Medical).png "img") : 상병,처방 코드, [자궁근종(HIFU)](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-11Myoma(HIFU).png "img"), [유방암의증](https://github.com/byungryung/obgycommuidea/blob/master/image/ON-12BreastCA.png "img") : 상병,처방 코드
 ## [불임및내분비](불임및내분비)
-**경구피임제** : 상병,처방 코드, **AUB** : 상병,처방 코드, AUB (갱년기) : 상병,처방 코드, AUB (폐경기) : 상병,처방 코드, AUB (심한출혈) : 상병,처방 코드, **불임** : 상병,처방 코드, **폐경** : 상병,처방 코드, **HRT** : 상병,처방 코드, 무월경 : 상병,처방 코드, **PCOS** : 상병,처방 코드, **습관성유산** : 상병,처방 코드, **루프** : 상병,처방 코드, **임플라논** : 상병,처방 코드, **BMD** : 상병,처방 코드, **골다공증** 진단 : 상병,처방 코드, 골다공증 치료 : 상병,처방 코드
+[경구피임제](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-01OC.png "img") 상병,처방 코드,
+[AUB](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-02AUBadolesence.png "img") 상병,처방 코드,
+[AUB (갱년기)](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-03AUBpremenopause.png "img") 상병,처방 코드,
+[AUB (폐경기)](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-04AUBMS.png "img") 상병,처방 코드,
+[AUB (심한출혈)](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-05AUBseverebleeding.png "img")상병,처방 코드,
+[불임](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-06infertility.png "img") 상병,처방 코드,
+[폐경](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07menopause.png "img") 상병,처방 코드,
+[HRT](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07.01HRT.png "img") 상병,처방 코드,
+[무월경](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-08amenorrhea.png "img") 상병,처방 코드,
+[PCOS](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-09PCO.png "img") 상병,처방 코드,
+[습관성유산](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-10havitualAb.png "img") 상병,처방 코드,
+[루프](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-11LOOP.png "img") 상병,처방 코드,
+[임플라논](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-12Implanon.png "img") 상병,처방 코드,
+[BMD](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-14BMD.png "img") 상병,처방 코드,
+[골다공증 진단](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-15osteoporosisDx.png "img") 상병,처방 코드,
+[골다공증 치료](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-16osteoporosisTx.png "img") 상병,처방 코드
 ## [UroGynecology](UroGynecology)
 **요역동학검사** : 상병,처방 코드, **요실금(수술적치료)** : 상병,처방 코드, **TOT재수술**시 : 상병,처방 코드, **TOT** : 상병,처방 코드, **pessary 재삽입**
 ## [내과질환](내과질환)

@@ -107,7 +107,9 @@
 [부종](https://github.com/byungryung/obgycommuidea/blob/master/image/MED-05edema.png "img") 상병및 검사,
 [간기능검사이상](https://github.com/byungryung/obgycommuidea/blob/master/image/MED-06AbnormalLFT.png "img")
 ## [LAW](LAW)
-**의료보험**, [왜](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_why.png "img") 건강보험에 대해서 알아야 하는가?,
+**의료보험**
+***
+[왜](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_why.png "img") 건강보험에 대해서 알아야 하는가?,
 [국민건강보험의 이해: 각 직역별](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_frame.png "img"),
 [제41조(요양급여)](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_41.png "img"),
 [제8조(요양급여의 범위 등)](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_8.png "img"),

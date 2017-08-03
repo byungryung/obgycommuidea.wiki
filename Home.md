@@ -107,8 +107,7 @@
 [부종](https://github.com/byungryung/obgycommuidea/blob/master/image/MED-05edema.png "img") 상병및 검사,
 [간기능검사이상](https://github.com/byungryung/obgycommuidea/blob/master/image/MED-06AbnormalLFT.png "img")
 ## [LAW](LAW)
-**의료보험**
-***
+### 의료보험
 [왜](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_why.png "img") 건강보험에 대해서 알아야 하는가?,
 [국민건강보험의 이해: 각 직역별](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_frame.png "img"),
 [제41조(요양급여)](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_41.png "img"),
@@ -121,7 +120,7 @@
 [주사료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryinj.png "img"),
 [마취료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryane.png "img"),
 [처치및 수술료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryOP.png "img"),
-[전혈및 혈액성분 제제료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryblood.png "img"),**의료보험**, 
+[전혈및 혈액성분 제제료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryblood.png "img") ***
 [실손보험](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_AI.png "img"),
 우리나라의 급여system의 이해와 [독소조항](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_bi.png "img"),
 [비급여 산부인과에서 조심할부분 I](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00bi.png "img"),
@@ -135,7 +134,8 @@
 [비급여원내 약품관_외용약](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-10cream.png "img"),
 삭감 조심해야할 약물 - [항히스타민 제제들](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-11antihistamin.png "img"),
 [2016년 질식분만숫가 변화](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-122016OBchange.png "img"),
-**DRG 포괄수가제**,  [환자분류체계](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_overview.png "img") overview,
+### DRG 포괄수가제
+[환자분류체계](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_overview.png "img") overview,
 [한국형 DRG](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_KDRGoverview.png "img") overview,
 [주진단과 보조진단](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_maDx2Dx.png "img"),
 [보조진단의 중요성](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_2Dximportant.png "img"),
@@ -160,9 +160,10 @@
 [마취관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_ane.png "img"),
 [검사관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_lab.png "img"),
 [기타](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_other.png "img"),
-[제왕절개 DRG관련 QA](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-03CSECDRG.png "img"), **DRG포괄수가제**,
+[제왕절개 DRG관련 QA](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-03CSECDRG.png "img") ***
 [치료,재료 신고 방법](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13materialsingo.png "img"),
-**현지조사**, 현지조사 [대강](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa.png "img"),
+### 현지조사
+현지조사 [대강](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa.png "img"),
 관리항목별 [선정기준 예시](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_essential1.png "img"),
 [행정조사기본법](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_LAW.png "img"),
 [행정조사 종류](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_category.png "img"),
@@ -170,7 +171,9 @@
 [제출 요구 서류 및 그 의미](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_requestpaper.png "img"),
 [부당청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_miss.png "img") 에시,
 [허위청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_false.png "img") 예시,
-현지조사 대한 [전략](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_strategy.png "img"),**현지조사**,[약재](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse.png "img") **급여/비급여 비교** ,
+현지조사 대한 [전략](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_strategy.png "img")
+***
+[약재](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse.png "img") **급여/비급여 비교** ,
 [행위/치료대](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse1.png "img") 급여/비급여 비교,
 [검사](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse2.png "img") 급여/비급여 비교,
 [요양급여, 신의료기술등의 요양급여 결정신청](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse3.png "img") 법률,

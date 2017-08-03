@@ -15,7 +15,40 @@
 ## [Ultrasonography](Ultrasonography) 
 초음파 급여화 [원칙](https://github.com/byungryung/obgycommuidea/blob/master/image/US-01principle.png "img"), [임신주수별 급여 횟수 및 차트기재 내용](https://github.com/byungryung/obgycommuidea/blob/master/image/US-02charting.png "img"), [도플러 10% 가산](https://github.com/byungryung/obgycommuidea/blob/master/image/US-03Adddoppler.png "img") : 언제 가능, [임산부 일반초음파 QNA](https://github.com/byungryung/obgycommuidea/blob/master/image/US-04OBcharting.png "img"), [임산부 초음파 급여 table](https://github.com/byungryung/obgycommuidea/blob/master/image/US-05OBtable.png "img"), [7회 이상의 초음파](https://github.com/byungryung/obgycommuidea/blob/master/image/US-06OBOver7.png "img") 급여가능한 경우 : 상병,처방 코드, [기형아를 정밀계측](https://github.com/byungryung/obgycommuidea/blob/master/image/US-07OBabnormaly.png "img")한다는 의미는?, [고위험 임신의 범위](https://github.com/byungryung/obgycommuidea/blob/master/image/US-08OBhighrisk.png "img") : 상병,처방 코드, [다태임신](https://github.com/byungryung/obgycommuidea/blob/master/image/US-09OBtwin.png "img")의 초음파급여 : 상병,처방 코드, [비급여](https://github.com/byungryung/obgycommuidea/blob/master/image/US-10bee.png "img") 대상 초음파 , [초음파 급여화 QA](https://github.com/byungryung/obgycommuidea/blob/master/image/US-11QA.png "img"), [질병으로본 산과초음파](https://github.com/byungryung/obgycommuidea/blob/master/image/US-12Commonsituation.png "img"), [부인과 초음파](https://github.com/byungryung/obgycommuidea/blob/master/image/US-13GY.png "img")의 급여 : 상병,처방 코드,[여성생식기 초음파 및 유도초음파](https://github.com/byungryung/obgycommuidea/blob/master/image/US-14GYtable.png "img") : 상병,처방 코드 
 ## [Obstetrics](Obstetrics)
-2017년 보험숫가변동: **외래본인부담금인하**,2016년 보험숫가변동 : **초음파급여화, 질식분만및 제왕절개 숫가변동**, **고위험비교** 질식분만vs제왕절개vs초음파,** 쌍둥이질식분만** : 상병,처방 코드, 쌍둥이질식과 제왕절개동반시 : 상병,처방 코드, **요임신반응검사** : 보험여부, **산전검사** : 보험,비보험등, **풍진** at pregnancy : 상병,처방 코드, **varicella-zoster** at pregnancy : 수두의 위험, 대상포진은 나쁘지 않다,**기형아선별검사** : 상병,처방 코드, **양수검사** : 상병,처방 코드, **지카바이러스** : 상병,처방 코드, **GBS culture** at pregnancy : 상병,처방 코드, **병원외분만**시 : 상병,처방 코드, **NST** : 상병,처방 코드, **Cardiotocography** : 상병,처방 코드, **OGTT** : 상병,처방 코드, **사산** : 상병,처방 코드, **계류유산** : 상병,처방 코드, **자궁경부봉합술** : 상병,처방 코드, **산후출혈** : 상병,처방 코드, **VBAC** : 상병,처방 코드, 질식분만 숫가 : 상병,처방 코드, **회음열창봉합술** : 상병,처방 코드, **POSTDELIVERY SCAR PROBLEM** : 상병,처방 코드, **PROM** : 상병,처방 코드, **빈혈** : 상병,처방 코드, **자궁외임신** : 상병,처방 코드, 제왕절개후 비행탑승가능시기 : 상병,처방 코드, **직장질루교정술** : 상병,처방 코드, **처방의약품반납** 가능여무 : 상병,처방 코드, **무통분만** : 상병,처방 코드, **출산진료비지원** : 상병,처방 코드
+2017년 보험숫가변동, [외래본인부담금인하](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-002017change.png "img"), 
+2016년 보험숫가변동 : [초음파급여화, 질식분만및 제왕절개 숫가변동](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-002016change.png "img"),
+[고위험비교](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-23vsHighrisk.png "img") 질식분만vs제왕절개vs초음파,
+[쌍둥이질식분만](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-01TwinVD.png "img") : 상병,처방 코드,
+[쌍둥이질식과 제왕절개동반시](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-02TwinsecondCsec.png "img") : 상병,처방 코드,  
+[요임신반응검사](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-02.1PregnancyconfirmDx.png "img") : 보험여부, 
+[산전검사](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-03ANClabo.png "img") : 보험,비보험등, 
+[풍진](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-04RUBELLA.png "img") at pregnancy : 상병,처방 코드,   
+[varicella-zoster](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-51varicella.png "img") at pregnancy : 상병,처방 코드 ,  
+[기형아선별검사](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-05FetalScreening.png "img") : 상병,처방 코드, 
+[양수검사](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-05.01Amniocentesis.png "img") : 상병,처방 코드, 
+[지카바이러스](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-06ZIKAatPreg.png "img") : 상병,처방 코드, 
+[GBS culture](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-06.01GBSatPreg.png "img") at pregnancy : 상병,처방 코드, 
+[병원외분만](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-07AccidentalOOHbirth.png "img")시 : 상병,처방 코드, 
+[NST](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-08NST.png "img") : 상병,처방 코드, 
+[Cardiotocography](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-09Cardiotocography.png "img") : 상병,처방 코드, 
+[OGTT](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-10OGTT.png "img") : 상병,처방 코드, 
+[사산](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-11STILLBIRTH.png "img") : 상병,처방 코드, 
+[계류유산](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-11.2MissedA.png "img") : 상병,처방 코드, 
+[자궁경부봉합술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-23circlage.png "img") : 상병,처방 코드, 
+[산후출혈](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-12PPH.png "img") : 상병,처방 코드, 
+[VBAC](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-13VBAC.png "img") : 상병,처방 코드, 
+[질식분만 숫가](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-13.01Deliverypee.png "img"), 
+[회음열창봉합술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-14.01Episucture.png "img") : 상병,처방 코드, 
+[POSTDELIVERY SCAR PROBLEM](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-15Scar.png "img") : 상병,처방 코드,
+[PROM](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-16PROM.png "img") : 상병,처방 코드 , 
+[빈혈](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-17ANEMIA.png "img") : 상병,처방 코드, 
+[자궁외임신](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-18ectopy.png "img") : 상병,처방 코드, 
+제왕절개후 [비행탑승가능시기](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19PostCSECair.png "img"), 
+[직장질루교정술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19.01PostVDfistula.png "img") : 상병,처방 코드, 
+[처방의약품반납 가능여부](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png "img"),
+[무통분만](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-21epidural.png "img"), 
+[출산진료비지원 ]https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img")
+
 ## [Gynecology](Gynecology)
 **소음순유착** : 상병,처방 코드, 에스트로젠크림만드는 법, **곤지름**: 상병,처방 코드, 알다라크림, **바도린선** : 상병,처방 코드, **외음부 농양** : 상병,처방 코드, **외음종양** : 상병,처방 코드, **자궁경관개대술** : 상병,처방 코드, 봉합사제거술 : 상병,처방 코드, **질이물제거술** : 상병,처방 코드, **외래주사만** : 상병,처방 코드, **방광염** : 상병,처방 코드, **혈뇨** : 상병,처방 코드, **질외음캔디다증** : 상병,처방 코드, **세균성질염** : 상병,처방 코드, 질염관련 **PCR**검사 : 상병,처방 코드, 질염관련 **균배양검사** : 상병,처방 코드, **헤르페스성 질염** : 상병,처방 코드, **임질** : 상병,처방 코드, **매독** : 상병,처방 코드, **질강처치** : 상병,처방 코드, **Vaginal laceration** : 상병,처방 코드, **Vulva hematoma** : 상병,처방 코드, **주사바늘에 찔렸을때** : 상병,처방 코드, **수술당일 청구된 수술후 처치료**
 ## [Oncology](Oncology)

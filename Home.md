@@ -47,7 +47,7 @@
 [직장질루교정술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19.01PostVDfistula.png "img") : 상병,처방 코드, 
 [처방의약품반납 가능여부](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png "img"),
 [무통분만](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-21epidural.png "img"), 
-[출산진료비지원 ]https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img")
+[출산진료비지원 ](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img")
 
 ## [Gynecology](Gynecology)
 **소음순유착** : 상병,처방 코드, 에스트로젠크림만드는 법, **곤지름**: 상병,처방 코드, 알다라크림, **바도린선** : 상병,처방 코드, **외음부 농양** : 상병,처방 코드, **외음종양** : 상병,처방 코드, **자궁경관개대술** : 상병,처방 코드, 봉합사제거술 : 상병,처방 코드, **질이물제거술** : 상병,처방 코드, **외래주사만** : 상병,처방 코드, **방광염** : 상병,처방 코드, **혈뇨** : 상병,처방 코드, **질외음캔디다증** : 상병,처방 코드, **세균성질염** : 상병,처방 코드, 질염관련 **PCR**검사 : 상병,처방 코드, 질염관련 **균배양검사** : 상병,처방 코드, **헤르페스성 질염** : 상병,처방 코드, **임질** : 상병,처방 코드, **매독** : 상병,처방 코드, **질강처치** : 상병,처방 코드, **Vaginal laceration** : 상병,처방 코드, **Vulva hematoma** : 상병,처방 코드, **주사바늘에 찔렸을때** : 상병,처방 코드, **수술당일 청구된 수술후 처치료**

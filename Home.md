@@ -70,7 +70,7 @@
 [매독](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-18syphilis.png "img") : 상병,처방 코드,
 [질강처치](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-19vaginaldouch.png "img") : 상병,처방 코드,
 [Vaginal laceration](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-20Vaginallaceration.png "img") : 상병,처방 코드,
-[Vulva hematoma : 상병,처방 코드 (https://github.com/byungryung/obgycommuidea/blob/master/image/GY-21Vulvahematoma.png "img") ,
+[Vulva hematoma](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-21Vulvahematoma.png "img") : 상병,처방 코드,
 [주사바늘에 찔렸을때](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-22neddlepuncture.png "img") : 상병,처방 코드,
 [수술당일 청구된 수술후 처치료](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-23todaypostopcare.png "img")
 ## [Oncology](Oncology)

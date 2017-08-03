@@ -120,7 +120,8 @@
 [주사료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryinj.png "img"),
 [마취료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryane.png "img"),
 [처치및 수술료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryOP.png "img"),
-[전혈및 혈액성분 제제료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryblood.png "img") ***
+[전혈및 혈액성분 제제료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_salaryblood.png "img") 
+***
 [실손보험](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_AI.png "img"),
 우리나라의 급여system의 이해와 [독소조항](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00_1insurance_bi.png "img"),
 [비급여 산부인과에서 조심할부분 I](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-00bi.png "img"),
@@ -160,7 +161,8 @@
 [마취관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_ane.png "img"),
 [검사관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_lab.png "img"),
 [기타](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13DRG_other.png "img"),
-[제왕절개 DRG관련 QA](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-03CSECDRG.png "img") ***
+[제왕절개 DRG관련 QA](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-03CSECDRG.png "img")
+***
 [치료,재료 신고 방법](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-13materialsingo.png "img"),
 ### 현지조사
 현지조사 [대강](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa.png "img"),

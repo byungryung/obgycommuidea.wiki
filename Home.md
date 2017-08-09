@@ -31,7 +31,7 @@
 [빈혈](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-17ANEMIA.png "img") : 상병,처방 코드, 
 [자궁외임신](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-18ectopy.png "img") : 상병,처방 코드, 
 제왕절개후 [비행탑승가능시기](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19PostCSECair.png "img"), 
-[직장질루교정술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19.01PostVDfistula.png "img") : 상병,처방 코드, [처방의약품반납 가능여부](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png "img"),
+[직장질루교정술](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-19.01PostVDfistula.png "img") : 상병,처방 코드, [모유수유](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-41Lactionstop.png "img") : 카버락틴, 팔로델, 슈다페트사용과 모유량증가 약물등, [처방의약품반납 가능여부](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-20twoanesthesia.png "img"),
 [무통분만](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-21epidural.png "img"), 
 [출산진료비지원 ](https://github.com/byungryung/obgycommuidea/blob/master/image/OB-22share.png "img")
 

@@ -77,7 +77,7 @@
 [임플라논](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-12Implanon.png "img") 상병,처방 코드,
 [BMD](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-14BMD.png "img") 상병,처방 코드,
 [골다공증 진단](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-15osteoporosisDx.png "img") 상병,처방 코드,
-[골다공증 치료](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-16osteoporosisTx.png "img") 상병,처방 코드
+[골다공증 치료](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-16osteoporosisTx.png "img") 상병,처방 코드, [자궁내막증](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-30endometriosis.png "img") : 상병및 비잔,졸라덱스  
 ## [UroGynecology](UroGynecology)
 [요역동학검사](https://github.com/byungryung/obgycommuidea/blob/master/image/URO-01UDS.png "img"),
 [요실금(수술적치료)](https://github.com/byungryung/obgycommuidea/blob/master/image/URO-02SIsurgicalTx.png "img") 상병,처방 코드,

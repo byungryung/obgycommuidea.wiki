@@ -181,7 +181,8 @@
 [당일 2회 진료시 진찰료 산정기준](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-42onedaytwodes.png "img"),
 의사의 [진료거부권](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-43rejectDx.png "img"),
 [대리처방](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-44insteadpre.png "img"),
-[차트열람](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-45chartre.png "img")
+[차트열람](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-45chartre.png "img"),
+[제증명수수료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-50paperfee.png "img")
 ## [Prevention](Prevention)
 산부인과 의사가 알아야할 [예방접종](https://github.com/byungryung/obgycommuidea/blob/master/image/PR-01.png "img"),
 여성 청소년 대상 [사람유두종바이러스 예방접종](https://github.com/byungryung/obgycommuidea/blob/master/image/PR-02.png "img") 사업

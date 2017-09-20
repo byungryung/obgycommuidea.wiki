@@ -70,6 +70,7 @@
 [불임](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-06infertility.png "img") 상병,처방 코드,
 [폐경](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07menopause.png "img") 상병,처방 코드,
 [HRT](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07.01HRT.png "img") 상병,처방 코드,
+[HRT처방](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07.02HRTpack.png "img") HRT 올바른 처방전 작성 방법(?),
 [무월경](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-08amenorrhea.png "img") 상병,처방 코드,
 [PCOS](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-09PCO.png "img") 상병,처방 코드,
 [습관성유산](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-10havitualAb.png "img") 상병,처방 코드,

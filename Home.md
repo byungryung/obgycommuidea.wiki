@@ -159,7 +159,8 @@
 [제출 요구 서류 및 그 의미](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_requestpaper.png "img"),
 [부당청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_miss.png "img") 에시,
 [허위청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_false.png "img") 예시,
-현지조사 대한 [전략](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_strategy.png "img")
+현지조사 대한 [전략](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_strategy.png "img"),
+[직원할인위법성](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_employee.png "img"),
 ***
 [약재](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse.png "img") **급여/비급여 비교** ,
 [행위/치료대](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse1.png "img") 급여/비급여 비교,

@@ -160,7 +160,9 @@
 [부당청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_miss.png "img") 에시,
 [허위청구](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_false.png "img") 예시,
 현지조사 대한 [전략](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_strategy.png "img"),
-[직원할인위법성](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_employee.png "img"),
+[직원할인위법성](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-21silsa_employee.png "img")
+### 노무관련
+[노무전반](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-52worker_general.png "img"), [휴가관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-52worker_time.png "img"),[임금관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-52worker_money.png "img"),[해고관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-52worker_fire.png "img")
 ***
 [약재](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse.png "img") **급여/비급여 비교** ,
 [행위/치료대](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-22TrueFalse1.png "img") 급여/비급여 비교,

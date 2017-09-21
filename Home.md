@@ -185,7 +185,12 @@
 의사의 [진료거부권](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-43rejectDx.png "img"),
 [대리처방](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-44insteadpre.png "img"),
 [차트열람](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-45chartre.png "img"),
-[제증명수수료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-50paperfee.png "img"),[DUR예외처방 관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-51DUR.png "img")
+[처방전](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-25.1prescription.png "img"),
+[진료기록부](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-60record.png "img"),
+[진료기록부열람](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-60recordview.png "img"),
+[진단서예시](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-41Dxpaper.png "img"), 
+[소견서및 진료확인서](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-41.1confirmDx.png "img"), 
+[제증명수수료](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-50paperfee.png "img"),[DUR예외처방 관련](https://github.com/byungryung/obgycommuidea/blob/master/image/LAW-51DUR.png "img"), 
 ## [Prevention](Prevention)
 산부인과 의사가 알아야할 [예방접종](https://github.com/byungryung/obgycommuidea/blob/master/image/PR-01.png "img"),
 여성 청소년 대상 [사람유두종바이러스 예방접종](https://github.com/byungryung/obgycommuidea/blob/master/image/PR-02.png "img") 사업

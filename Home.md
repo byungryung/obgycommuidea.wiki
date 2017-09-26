@@ -69,6 +69,7 @@
 [AUB (폐경기)](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-04AUBMS.png "img") 상병,처방 코드,
 [AUB (심한출혈)](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-05AUBseverebleeding.png "img")상병,처방 코드,
 [불임](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-06infertility.png "img") 상병,처방 코드,
+[불임보험적용](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-06.1infertilityInsurance.png "img"), [불임보험적용II](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-06.1infertilityInsurance2.png "img") ,
 [폐경](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07menopause.png "img") 상병,처방 코드,
 [HRT](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07.01HRT.png "img") 상병,처방 코드,
 [HRT처방](https://github.com/byungryung/obgycommuidea/blob/master/image/IN-07.02HRTpack.png "img") HRT 올바른 처방전 작성 방법(?),

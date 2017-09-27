@@ -55,6 +55,7 @@
 [헤르페스성 질염](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-16HERPES.png "img") : 상병,처방 코드,
 [임질](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-17Gonorrhea.png "img") : 상병,처방 코드,
 [매독](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-18syphilis.png "img") : 상병,처방 코드,
+[감염병신고](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-18.1infectionsingo.png "img") : 방법및 신고 사항들,
 [질강처치](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-19vaginaldouch.png "img") : 상병,처방 코드,
 [Vaginal laceration](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-20Vaginallaceration.png "img") : 상병,처방 코드,
 [Vulva hematoma](https://github.com/byungryung/obgycommuidea/blob/master/image/GY-21Vulvahematoma.png "img") : 상병,처방 코드,
